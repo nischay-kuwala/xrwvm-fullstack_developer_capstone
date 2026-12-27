@@ -8,13 +8,13 @@ class CarModelInline(admin.StackedInline):
 
 
 class CarModelAdmin(admin.ModelAdmin):
-    list_display = ['name', 'car_make', 'type', 'year', 'dealer_id']
-    list_filter = ['type', 'car_make', 'year']
-    search_fields = ['name']
+    list_display = ["name", "car_make", "type", "year", "dealer_id"]
+    list_filter = ["type", "car_make", "year"]
+    search_fields = ["name"]
 
 
 class CarMakeAdmin(admin.ModelAdmin):
-    list_display = ['name', 'description']
+    list_display = ["name", "description"]
     inlines = [CarModelInline]
 
 
